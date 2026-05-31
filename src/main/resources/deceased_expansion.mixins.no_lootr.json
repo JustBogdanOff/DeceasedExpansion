@@ -1,0 +1,31 @@
+{
+  "required": true,
+  "priority": 1000,
+  "package": "bogdan.deceased_expansion.mixins.no_lootr",
+  "refmap": "deceased_expansion.mixins.refmap.json",
+  "compatibilityLevel": "JAVA_17",
+  "plugin": "bogdan.deceased_expansion.mixins.NoLootrMixinPlugin",
+  "minVersion": "0.8.5",
+  "mixins": [
+    "another_furniture.DrawerBlockEntityMixin",
+    "another_furniture.DrawerBlockMixin",
+    "apocalypsenow.BlockEntitiesMixin",
+    "apocalypsenow.BlocksMixin",
+    "farmersdelight.CabinetBlockEntityMixin",
+    "farmersdelight.CabinetBlockMixin",
+    "furniture.BasicLootBlockEntityMixin",
+    "furniture.BlocksMixin",
+    "furniture.refurbished.BasicLootBlockEntityMixin",
+    "furniture.refurbished.BlocksMixin",
+    "redeco.BlockEntitiesMixin",
+    "redeco.BlocksMixin",
+    "zombie_extreme.BlockEntitiesMixin",
+    "zombie_extreme.BlocksMixin"
+  ],
+  "mixinextras": {
+    "minVersion": "0.5.3"
+  },
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

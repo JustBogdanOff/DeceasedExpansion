@@ -1,0 +1,19 @@
+buildscript {
+    repositories {
+        flatDir {
+            dirs = ["./renamer/"]
+        }
+    }
+    dependencies {
+        classpath("net.minecraftforge.renamer:renamer-gradle:1.1.0")
+    }
+}
+
+plugins {
+    id 'org.gradle.toolchains.foojay-resolver-convention' version '1.0.0'
+}
+
+includeBuild "remapper"
+
+
+

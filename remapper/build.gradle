@@ -1,0 +1,47 @@
+plugins {
+    id 'java-gradle-plugin'
+    id 'java'
+    id 'idea'
+    id 'net.minecraftforge.gradle' version '[7.0.23,8.0)'
+}
+
+apply plugin: 'net.minecraftforge.gradle'
+
+description = 'Utilities for remapping mod files'
+group = 'bogdan.gradle'
+version = '1.0'
+
+println "Version: $version"
+
+java {
+    toolchain.languageVersion = JavaLanguageVersion.of(17)
+    withSourcesJar()
+    withJavadocJar()
+}
+
+repositories {
+    mavenCentral()
+    gradlePluginPortal()
+    maven {
+        url = "https://maven.minecraftforge.net/releases/"
+    }
+}
+
+dependencies {
+    compileOnly "com.github.jezza:toml:1.2-java-8"
+    compileOnly "net.minecraftforge:renamer:2.2.2"
+    compileOnly "name.remal.gradle-api:gradle-api:9.1.0"
+}
+
+gradlePlugin {
+    plugins.register('remapper') {
+        id = 'bogdan.gradle.remapper'
+        implementationClass = 'bogdan.gradle.RemapperPlugin'
+        displayName = "Remapper"
+        description = project.description
+    }
+}
+
+tasks.named('jar', Jar) {
+    archiveClassifier = 'slim'
+}

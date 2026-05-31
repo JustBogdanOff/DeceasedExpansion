@@ -1,0 +1,69 @@
+v1.14-beta
+- Compat between Armor Set Bonuses and TACZ to allow for main/offhand gun armor set requirements
+
+v1.13-beta
+- Carryon hotfix
+
+v1.12-beta: 'Forgot I have a changelog'
+- Appended version to reflect modpack status
+- Added loot table merging, which will merge any items inside a loot table, potentially preventing over-fills
+- Fixed fridges not dropping items when broken
+- Spectators no longer trigger horde buildings
+- Fixed Zombie Extreme and Apocalypse Now not applying luck correctly outside of lootr
+- Adjusted lootr conversion to save items prior to conversion
+- Changed LSO's shear insulated armor recipe to return coat instead of voiding it
+- Fixed Blaze Stove using non-existing method
+- Lootr converted containers, when broken and placed again, can be used as standard containers (however, without the automation capabilities)
+- When rolling an empty loot table, a pity slip granting a dollar will be added
+- '-Ddead.convert=true', '-Ddead.no_split=true', and '-Ddead.merge=true' will enable lootr conversion, no split loot tables, and loot tables merging respectively
+- '-Ddead.sparkLogHordes=true' -> Starts a 5 minute spark client profiler for every horde
+- '-Ddead.hordes.noLog=true' -> Disables Hordes' horde logging
+
+v1.11
+- Fixed teleporting to initial world spawn when rejoining the server after respawning
+- Added Let's do Bakery to lootr conversion
+
+v1.10
+- Fixed MCF: Refurbished containers not being able to sort using Quark at random
+- Patched memory leak caused by dedicated server pregen with no players online
+
+v1.09
+- Fixed resilience bugging out armor bar
+- Fixed broken hearts being out of place
+
+v1.08
+- Fixed lootr containers not opening and throwing errors
+- Added Farmer's Delight and Re:Deco to lootr conversion
+- Fixed coke oven not bulk processing at an edge case
+- Thrown weapons enchanted with Return now return upon leaving player's simulation distance
+- Made tools enchantable with the Return enchantment
+- Fixed detailed attachment tooltip crashing game
+
+v1.07
+- Patched dupe for Zombie Extreme and Apocalypse Now lootr containers
+- Added more detailed attachment tooltips when holding a gun
+
+v1.06
+- Hotfix for mixins failing to find target, resulting in a crash at startup
+
+v1.05
+- Made LostCities respect block entity 'id' tag when extracting from palette
+- Added Mr.Crayfish's Furniture + Refurbished, Another Furniture, and Zombie Extreme to the lootr conversion
+- Made affected block entities and doors highlight interact when looking at them with TAC:Z weapons
+- Actually removed Quark's buttons from Sophisticated Backpacks
+
+v1.04
+- Made all Apocalypse Now containers behave like lootr containers
++ Feature disabled by default, you can change that in `config/deceased_expansion.cfg`
+- Backported Coke Oven's bulk recipe processing from 1.21
+- Removed Quark's buttons from Sophisticated Backpacks as they cause a conflicting overlap
+- Disabled CarryOn carrying for players in a Lost Souls haunted (horde) building
+
+v1.02
+- Updated CustomNPCs again to `1.20.1.20250729`
+
+v1.01
+- Updated CustomNPCs to `1.20.1.20250728`
+
+v1.0
+- Enclaused CustomNPCs' ranged projectile ticking method as to prevent it from calling a blockstate in an unloaded chunk

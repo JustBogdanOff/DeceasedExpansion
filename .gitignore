@@ -1,0 +1,32 @@
+# eclipse
+eclipse
+bin
+*.launch
+.settings
+.metadata
+.classpath
+.project
+
+# idea
+out
+*.ipr
+*.iws
+*.iml
+.idea
+.vscode
+
+# gradle
+build
+.gradle
+
+# other
+run
+run2
+run-data
+mods
+modifiedMods
+commonMods
+testMods
+
+# Files from Forge MDK
+forge*changelog.txt

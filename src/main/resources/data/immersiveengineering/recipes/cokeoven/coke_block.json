@@ -1,0 +1,14 @@
+{
+  "type": "immersiveengineering:coke_oven",
+  "creosote": 5000,
+  "input": {
+    "base_ingredient": {
+      "item": "minecraft:coal_block"
+    },
+    "count": 2
+  },
+  "result": {
+    "tag": "forge:storage_blocks/coal_coke"
+  },
+  "time": 6000
+}
